@@ -1,0 +1,27 @@
+<svg width="1000" height="100" viewBox="0 0 1000 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.35" />
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+  </defs>
+
+  <path d="M0 40 C 220 90, 380 5, 620 45 C 790 75, 900 25, 1000 40 L 1000 100 L 0 100 Z" fill="url(#waveGrad1)" />
+  <path d="M0 55 C 250 15, 450 95, 720 48 C 860 25, 940 60, 1000 50 L 1000 100 L 0 100 Z" fill="url(#waveGrad2)" />
+  <path d="M0 55 C 250 15, 450 95, 720 48 C 860 25, 940 60, 1000 50" stroke="url(#lineGrad)" stroke-width="2" fill="none" />
+
+  <text x="500" y="84" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.6">
+    Crafted with Clean Architecture  •  Gokulnath T
+  </text>
+</svg>

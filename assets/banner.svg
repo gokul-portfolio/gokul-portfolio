@@ -1,0 +1,124 @@
+<svg width="1000" height="240" viewBox="0 0 1000 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090D16" />
+      <stop offset="50%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#131B2E" />
+    </linearGradient>
+
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.6" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.6" />
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="15%" cy="20%" r="45%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="85%" cy="80%" r="45%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="996" height="236" rx="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.4; transform: scale(0.85); }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+    .dot-pulse {
+      transform-origin: 76px 52px;
+      animation: pulseDot 2.2s ease-in-out infinite;
+    }
+    .code-float {
+      animation: floatSlow 5s ease-in-out infinite;
+    }
+  </style>
+
+  <!-- Main Card -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="1000" height="240" fill="url(#bgGrad)" />
+    <rect x="0" y="0" width="1000" height="240" fill="url(#grid)" />
+    <rect x="0" y="0" width="1000" height="240" fill="url(#glowLeft)" />
+    <rect x="0" y="0" width="1000" height="240" fill="url(#glowRight)" />
+
+    <!-- Top Neon Accent Bar -->
+    <rect x="0" y="0" width="1000" height="4" fill="url(#accentGrad)" />
+
+    <!-- Decorative Right-Side Terminal / Architecture Graphic -->
+    <g class="code-float" opacity="0.9">
+      <rect x="685" y="34" width="265" height="172" rx="12" fill="#0B1120" stroke="#1E293B" stroke-width="1.5" />
+      <rect x="685" y="34" width="265" height="28" rx="12" fill="#131C31" />
+      <rect x="685" y="50" width="265" height="12" fill="#131C31" />
+      <circle cx="704" cy="48" r="4.5" fill="#F43F5E" />
+      <circle cx="719" cy="48" r="4.5" fill="#F59E0B" />
+      <circle cx="734" cy="48" r="4.5" fill="#10B981" />
+      <text x="752" y="52" fill="#64748B" font-family="Consolas, Monaco, monospace" font-size="11">gokul.config.ts</text>
+
+      <text x="702" y="84" fill="#C084FC" font-family="Consolas, Monaco, monospace" font-size="12">const</text>
+      <text x="742" y="84" fill="#38BDF8" font-family="Consolas, Monaco, monospace" font-size="12">engineer</text>
+      <text x="806" y="84" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="12">= {</text>
+
+      <text x="716" y="106" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="11.5">stack:</text>
+      <text x="762" y="106" fill="#34D399" font-family="Consolas, Monaco, monospace" font-size="11.5">"Next.js + Node"</text>
+      <text x="878" y="106" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="11.5">,</text>
+
+      <text x="716" y="126" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="11.5">domain:</text>
+      <text x="769" y="126" fill="#34D399" font-family="Consolas, Monaco, monospace" font-size="11.5">"ERP &amp; FinTech"</text>
+      <text x="878" y="126" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="11.5">,</text>
+
+      <text x="716" y="146" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="11.5">ai:</text>
+      <text x="744" y="146" fill="#FBBF24" font-family="Consolas, Monaco, monospace" font-size="11.5">["RAG", "MCP", "LLM"]</text>
+      <text x="900" y="146" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="11.5">,</text>
+
+      <text x="716" y="166" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="11.5">exp:</text>
+      <text x="752" y="166" fill="#38BDF8" font-family="Consolas, Monaco, monospace" font-size="11.5">"2+ Years"</text>
+
+      <text x="702" y="186" fill="#94A3B8" font-family="Consolas, Monaco, monospace" font-size="12">};</text>
+    </g>
+
+    <!-- Status Pill -->
+    <rect x="54" y="38" width="236" height="28" rx="14" fill="#0EA5E9" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1" />
+    <circle class="dot-pulse" cx="76" cy="52" r="4.5" fill="#34D399" />
+    <text x="90" y="56" fill="#BAE6FD" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">FULL STACK &amp; AI ENGINEER</text>
+
+    <!-- Name -->
+    <text x="54" y="118" fill="#F8FAFC" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-0.5">Gokulnath T</text>
+
+    <!-- Gradient Underline -->
+    <rect x="54" y="132" width="180" height="4" rx="2" fill="url(#accentGrad)" />
+
+    <!-- Subtitle -->
+    <text x="54" y="166" fill="#CBD5E1" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16.5" font-weight="500">
+      Enterprise ERP Systems  •  Next.js &amp; TypeScript  •  RAG &amp; MCP Solutions
+    </text>
+
+    <!-- Location Pill -->
+    <text x="54" y="198" fill="#94A3B8" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13.5" font-weight="500">
+      Coimbatore, Tamil Nadu, India   |   github.com/gokul-portfolio
+    </text>
+  </g>
+
+  <!-- Outer Glowing Border -->
+  <rect x="2" y="2" width="996" height="236" rx="18" stroke="url(#borderGrad)" stroke-width="1.5" fill="none" />
+</svg>
