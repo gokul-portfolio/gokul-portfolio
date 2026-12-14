@@ -110,7 +110,7 @@ I'm **Gokulnath T**, a **Full Stack Software Engineer** based in Coimbatore, Tam
 <br />
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gokul-portfolio&theme=tokyo-night&bg_color=090D16&color=38BDF8&line=818CF8&point=C084FC&area=true&hide_border=true" width="96%" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/38BDF8/gokul-portfolio" width="96%" alt="Contribution Graph" />
 </div>
 
 <br />
